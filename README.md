@@ -86,6 +86,7 @@ Servers that publish the capabilities and endpoints of Peppol participants.
 - [e-invoice-api](https://github.com/e-invoice-be/e-invoice-ts) - TypeScript client for the e-invoice.be Peppol API, published on npm as `e-invoice-api`.
 - [e-invoice-eu](https://github.com/gflohr/e-invoice-eu) - Generates EN 16931 invoices as UBL, CII, XRechnung or Factur-X from spreadsheet or JSON data.
 - [einvoicing](https://github.com/esvit/einvoicing) - JavaScript library to create and parse EN 16931 invoices, with support for Peppol BIS.
+- [eu-einvoice-reader](https://github.com/docfaro-com/eu-einvoice-reader) - TypeScript library that parses Peppol BIS and UBL 2.1 invoices, plus CII, FatturaPA, Facturae and KSeF XML, into one object.
 - [peppol-billing](https://github.com/alpha-service/peppol-billing) - Typed TypeScript library to generate and parse Peppol BIS Billing 3.0 invoices and credit notes.
 - [peppol-toolkit](https://github.com/PixelDrive/peppol-toolkit) - TypeScript toolkit to prepare and read documents for e-invoicing and Peppol integration.
 
