@@ -146,6 +146,7 @@ Servers that publish the capabilities and endpoints of Peppol participants.
 ## Command-line tools
 
 - [e-invoice-eu CLI](https://github.com/gflohr/e-invoice-eu/tree/main/apps/cli) - Command-line tool that generates EN 16931 invoices, including UBL, published on npm as `@e-invoice-eu/cli`.
+- [einvoice-check](https://github.com/docfaro-com/einvoice-check) - Node.js command-line pre-check that reports common EN 16931 and XRechnung rule findings for Peppol BIS, UBL and CII invoices.
 - [Peppol CLI](https://github.com/e-invoice-be/peppol-cli) - Command-line client for Peppol to send and receive documents, validate XML files and look up participants.
 
 ## MCP servers and agent skills
