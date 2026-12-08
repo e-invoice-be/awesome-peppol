@@ -135,6 +135,7 @@ Servers that publish the capabilities and endpoints of Peppol participants.
 - [ph-schematron](https://github.com/phax/ph-schematron) - Java Schematron library with pure, XSLT and SchXslt engines.
 - [phive](https://github.com/phax/phive) - Generic Java validation engine for business documents, based on XML Schema and Schematron.
 - [phive-rules](https://github.com/phax/phive-rules) - Validation rule sets for phive, including Peppol BIS, EN 16931, XRechnung and other national formats.
+- [xrechnung-fehlercodes](https://github.com/xrechnung-pro/xrechnung-fehlercodes) - German explanations of 307 validation rules, including PEPPOL-EN16931 rules, with cause and fix, as JSON and CSV.
 
 ## Conversion and rendering
 
