@@ -153,6 +153,7 @@ Servers that publish the capabilities and endpoints of Peppol participants.
 Model Context Protocol servers and skills that give AI assistants access to Peppol data or services.
 
 - [Billit MCP](https://github.com/eltyBelgium/billit-mcp) - MCP server for the Belgian Billit e-invoicing and Peppol platform API.
+- [Company Check EU](https://github.com/bartomeuagusti-prog/company-check-eu) - Remote MCP server and REST API that check a company's registry record, VAT validity in VIES and Peppol reachability.
 - [e-invoice.be MCP server](https://e-invoice.be/mcp) - Remote MCP server at `api.e-invoice.be/mcp` with read-only tools for documents, deliveries and participant lookup.
 - [e-invoice.be Peppol skill](https://www.skills.sh/e-invoice-be/peppol-cli/peppol) - Agent skill for the Peppol CLI. Install it with `npx skills add e-invoice-be/peppol-cli`.
 - [mcp-einvoicing-be](https://github.com/cmendezs/mcp-einvoicing-be) - MCP server to validate, generate and transform Belgian Peppol BIS 3.0 invoices and look up participants.
