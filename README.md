@@ -129,6 +129,7 @@ Servers that publish the capabilities and endpoints of Peppol participants.
 - [EU eInvoicing validator](https://www.itb.ec.europa.eu/invoice/upload) - European Commission online validator for EN 16931 invoices in UBL and CII syntax.
 - [KoSIT Validator](https://github.com/itplr-kosit/validator) - Java command-line tool and library that validates XML with XML Schema and Schematron scenarios.
 - [KoSIT Validator configuration for Peppol BIS](https://github.com/itplr-kosit/validator-configuration-bis) - Ready-to-use KoSIT Validator scenarios for Peppol BIS Billing 3.0.
+- [LightningPDF Peppol Validator](https://lightningpdf.dev/tools/peppol-validator) - Online pre-flight check of Peppol BIS Billing 3.0 UBL invoices against 23 EN 16931 business rules.
 - [Mustang](https://github.com/ZUGFeRD/mustangproject) - Java library, validator and command-line tool for Factur-X, ZUGFeRD, XRechnung and CII invoices.
 - [Peppol Practical validation](https://peppol.helger.com/public/menuitem-validation-upload) - Online upload validator based on phive for Peppol BIS and many national rule sets.
 - [peppolvalidator.com](https://peppolvalidator.com/) - Online validator for UBL invoices and credit notes against BIS Billing 3.0, EN 16931 and national rules.
