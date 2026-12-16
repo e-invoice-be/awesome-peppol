@@ -125,6 +125,7 @@ Servers that publish the capabilities and endpoints of Peppol participants.
 
 ## Validation
 
+- [Beleq Peppol BIS 3.0 Validator](https://beleq.app/validator/?lang=en) - Online KoSIT validator for OpenPeppol BIS Billing 3.0 UBL 2.1 invoices and credit notes with zero file retention.
 - [e-invoice.be Peppol Validator](https://e-invoice.be/peppol-validator) - Online validator for Peppol BIS 3.0 and UBL 2.1 invoices against EN 16931 and Peppol Schematron rules.
 - [EU eInvoicing validator](https://www.itb.ec.europa.eu/invoice/upload) - European Commission online validator for EN 16931 invoices in UBL and CII syntax.
 - [KoSIT Validator](https://github.com/itplr-kosit/validator) - Java command-line tool and library that validates XML with XML Schema and Schematron scenarios.
