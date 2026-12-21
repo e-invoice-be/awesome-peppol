@@ -171,6 +171,7 @@ Model Context Protocol servers and skills that give AI assistants access to Pepp
 ## Test tools and sample files
 
 - [BIS Billing 3.0 examples](https://github.com/OpenPeppol/peppol-bis-invoice-3/tree/master/rules/examples) - Official OpenPeppol example invoices and credit notes for Peppol BIS Billing 3.0.
+- [E-Rechnungsabgleich](https://e-rechnungsabgleich.pages.dev/testfall#peppol) - Compares EUR amounts in Peppol BIS Billing UBL invoices against an ERP CSV with a worked prepayment example.
 - [NPa Peppol Test Tool](https://test.peppolautoriteit.nl/) - Dutch Peppol Authority tool to send and receive test documents on the Peppol test network.
 - [Peppol Testbed](https://www.testbed.peppol.org/) - OpenPeppol conformance testing platform for Access Point and SMP service providers.
 - [SI-UBL test set](https://github.com/peppolautoriteit-nl/testset) - Dutch Peppol Authority test documents for SI-UBL that should pass, warn or fail validation.
