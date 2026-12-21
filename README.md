@@ -157,6 +157,7 @@ Model Context Protocol servers and skills that give AI assistants access to Pepp
 - [e-invoice.be Peppol skill](https://www.skills.sh/e-invoice-be/peppol-cli/peppol) - Agent skill for the Peppol CLI. Install it with `npx skills add e-invoice-be/peppol-cli`.
 - [mcp-einvoicing-be](https://github.com/cmendezs/mcp-einvoicing-be) - MCP server to validate, generate and transform Belgian Peppol BIS 3.0 invoices and look up participants.
 - [mcp-peppol](https://github.com/pipeworx-io/mcp-peppol) - MCP server for Peppol participant lookup through the SML, SMPs and the Peppol Directory.
+- [OCSS Registry](https://github.com/lulurara885/ocss-registry) - Apache-2.0 MCP server and source-verified compliance schema covering Peppol (Belgium, Poland KSeF, EU ViDA, Singapore InvoiceNow) and 21 e-invoicing/VAT jurisdictions with 18 executable validators.
 - [phoss Peppol MCP](https://github.com/Helger-IT/phoss-peppol-mcp) - Java MCP server with tools for SMP lookup, document type support checks and Peppol DNS resolution.
 
 ## Directories and lookup
