@@ -135,6 +135,8 @@ Servers that publish the capabilities and endpoints of Peppol participants.
 - [ph-schematron](https://github.com/phax/ph-schematron) - Java Schematron library with pure, XSLT and SchXslt engines.
 - [phive](https://github.com/phax/phive) - Generic Java validation engine for business documents, based on XML Schema and Schematron.
 - [phive-rules](https://github.com/phax/phive-rules) - Validation rule sets for phive, including Peppol BIS, EN 16931, XRechnung and other national formats.
+- [pint-om-check](https://github.com/sarvin-tech/pint-om-check) - Node.js validator that runs the official Peppol PINT OM (Oman) Schematron rules without Java.
+
 
 ## Conversion and rendering
 
