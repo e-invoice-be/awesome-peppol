@@ -141,6 +141,7 @@ Servers that publish the capabilities and endpoints of Peppol participants.
 - [BIS presentation XSLT](https://github.com/SingleFaceToIndustry/bis_presentation_xslt) - XSLT stylesheets that render key Peppol BIS transactions in a human-readable form.
 - [en16931-cii2ubl](https://github.com/phax/en16931-cii2ubl) - Java converter for EN 16931 invoices from UN/CEFACT CII to UBL.
 - [GOBL UBL](https://github.com/invopop/gobl.ubl) - Go library that converts GOBL documents to and from UBL, with a Peppol context.
+- [InvoiceBox](https://p-valentin.github.io/invoicebox/peppol/) - Offline client-side browser tool that batch-converts Peppol BIS 3.0, UBL 2.1, XRechnung, and ZUGFeRD XML invoices and nested ZIPs into 4-sheet Excel (.xlsx) and printable PDFs.
 - [XRechnung visualization](https://github.com/itplr-kosit/xrechnung-visualization) - XSL transformations that render XRechnung and EN 16931 invoices as HTML or PDF.
 
 ## Command-line tools
